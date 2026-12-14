@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "name": "REITValue Global Universe",
+    "as_of": "2026-12-14",
+    "investor_residency": "Saudi Arabia Resident (0% local CGT/div; SAR pegged 3.75/USD; US NRA $60k estate tax under IRC §2104)",
+    "macro_context": {
+      "us_quadrant": "Q4 Inflationary Bust (US10Y 4.93%, Fed 4.25%, PPI +12.79%, HY OAS 376bps)",
+      "china_quadrant": "Q3 Deflationary Bust (PMI 49.4, M1 3.2%->4.4%)"
+    },
+    "saudi_wht_schedule_pct": {
+      "US": 30.0,
+      "SG": 0.0,
+      "HK": 0.0,
+      "UK": 20.0,
+      "EU_BE": 30.0,
+      "EU_DE": 26.375,
+      "EU_FR": 25.0,
+      "EU_ES": 19.0,
+      "JP": 15.315,
+      "AU": 15.0,
+      "CA": 25.0,
+      "SA": 0.0
+    }
+  },
+  "reits": [
+    {"ticker": "PLD", "name": "Prologis Inc", "country": "US", "exchange": "NYSE", "ccy": "USD", "sector": "Industrial / Logistics", "wht_pct": 30.0, "us_situs": true, "gross_yield_pct": 3.55, "ffo_growth_3y_pct": 7.8, "p_ffo": 18.4, "p_nav": 0.96, "gearing_pct": 31.0, "icr": 5.8, "fixed_debt_pct": 89.0, "occupancy_pct": 96.2, "wale_yrs": 4.9},
+    {"ticker": "EQIX", "name": "Equinix Inc", "country": "US", "exchange": "NASDAQ", "ccy": "USD", "sector": "Data Centers", "wht_pct": 30.0, "us_situs": true, "gross_yield_pct": 2.05, "ffo_growth_3y_pct": 9.5, "p_ffo": 23.8, "p_nav": 1.12, "gearing_pct": 33.5, "icr": 6.4, "fixed_debt_pct": 95.0, "occupancy_pct": 92.0, "wale_yrs": 6.5},
+    {"ticker": "DLR", "name": "Digital Realty Trust", "country": "US", "exchange": "NYSE", "ccy": "USD", "sector": "Data Centers", "wht_pct": 30.0, "us_situs": true, "gross_yield_pct": 3.15, "ffo_growth_3y_pct": 6.5, "p_ffo": 21.2, "p_nav": 1.04, "gearing_pct": 36.0, "icr": 4.3, "fixed_debt_pct": 87.0, "occupancy_pct": 85.5, "wale_yrs": 4.8},
+    {"ticker": "AMT", "name": "American Tower Corp", "country": "US", "exchange": "NYSE", "ccy": "USD", "sector": "Digital Towers", "wht_pct": 30.0, "us_situs": true, "gross_yield_pct": 3.45, "ffo_growth_3y_pct": 6.2, "p_ffo": 17.5, "p_nav": 0.94, "gearing_pct": 44.0, "icr": 4.5, "fixed_debt_pct": 88.0, "occupancy_pct": 98.0, "wale_yrs": 6.2},
+    {"ticker": "O", "name": "Realty Income Corp", "country": "US", "exchange": "NYSE", "ccy": "USD", "sector": "Net Lease Retail", "wht_pct": 30.0, "us_situs": true, "gross_yield_pct": 5.85, "ffo_growth_3y_pct": 3.2, "p_ffo": 12.8, "p_nav": 0.92, "gearing_pct": 38.5, "icr": 4.6, "fixed_debt_pct": 92.0, "occupancy_pct": 98.7, "wale_yrs": 9.4},
+    {"ticker": "PSA", "name": "Public Storage", "country": "US", "exchange": "NYSE", "ccy": "USD", "sector": "Self-Storage", "wht_pct": 30.0, "us_situs": true, "gross_yield_pct": 4.15, "ffo_growth_3y_pct": 4.5, "p_ffo": 16.9, "p_nav": 0.95, "gearing_pct": 21.0, "icr": 8.5, "fixed_debt_pct": 94.0, "occupancy_pct": 92.5, "wale_yrs": 0.5},
+    {"ticker": "WELL", "name": "Welltower Inc", "country": "US", "exchange": "NYSE", "ccy": "USD", "sector": "Healthcare / Senior Housing", "wht_pct": 30.0, "us_situs": true, "gross_yield_pct": 2.35, "ffo_growth_3y_pct": 11.2, "p_ffo": 24.5, "p_nav": 1.28, "gearing_pct": 28.0, "icr": 5.4, "fixed_debt_pct": 86.0, "occupancy_pct": 86.4, "wale_yrs": 7.0},
+    {"ticker": "VICI", "name": "VICI Properties Inc", "country": "US", "exchange": "NYSE", "ccy": "USD", "sector": "Experiential Net Lease", "wht_pct": 30.0, "us_situs": true, "gross_yield_pct": 5.95, "ffo_growth_3y_pct": 4.4, "p_ffo": 12.1, "p_nav": 0.93, "gearing_pct": 37.0, "icr": 4.8, "fixed_debt_pct": 98.0, "occupancy_pct": 100.0, "wale_yrs": 41.0},
+
+    {"ticker": "C38U.SI", "name": "CapitaLand Integrated Comm. Trust", "country": "SG", "exchange": "SGX", "ccy": "SGD", "sector": "Prime Retail / Office", "wht_pct": 0.0, "us_situs": false, "gross_yield_pct": 5.45, "ffo_growth_3y_pct": 3.4, "p_ffo": 16.8, "p_nav": 0.94, "gearing_pct": 39.2, "icr": 3.1, "fixed_debt_pct": 78.0, "occupancy_pct": 96.8, "wale_yrs": 3.6},
+    {"ticker": "A17U.SI", "name": "CapitaLand Ascendas REIT", "country": "SG", "exchange": "SGX", "ccy": "SGD", "sector": "Industrial / Data Centers", "wht_pct": 0.0, "us_situs": false, "gross_yield_pct": 5.80, "ffo_growth_3y_pct": 3.8, "p_ffo": 15.6, "p_nav": 1.08, "gearing_pct": 37.8, "icr": 3.7, "fixed_debt_pct": 83.0, "occupancy_pct": 93.1, "wale_yrs": 3.8},
+    {"ticker": "AJBU.SI", "name": "Keppel DC REIT", "country": "SG", "exchange": "SGX", "ccy": "SGD", "sector": "Data Centers", "wht_pct": 0.0, "us_situs": false, "gross_yield_pct": 4.85, "ffo_growth_3y_pct": 6.4, "p_ffo": 19.2, "p_nav": 1.38, "gearing_pct": 35.4, "icr": 4.9, "fixed_debt_pct": 74.0, "occupancy_pct": 97.6, "wale_yrs": 6.4},
+    {"ticker": "M44U.SI", "name": "Mapletree Logistics Trust", "country": "SG", "exchange": "SGX", "ccy": "SGD", "sector": "Industrial / Logistics", "wht_pct": 0.0, "us_situs": false, "gross_yield_pct": 6.45, "ffo_growth_3y_pct": 1.8, "p_ffo": 14.5, "p_nav": 0.92, "gearing_pct": 39.8, "icr": 3.1, "fixed_debt_pct": 82.0, "occupancy_pct": 96.0, "wale_yrs": 2.9},
+    {"ticker": "ME8U.SI", "name": "Mapletree Industrial Trust", "country": "SG", "exchange": "SGX", "ccy": "SGD", "sector": "Industrial / Data Centers", "wht_pct": 0.0, "us_situs": false, "gross_yield_pct": 6.05, "ffo_growth_3y_pct": 3.5, "p_ffo": 15.2, "p_nav": 1.12, "gearing_pct": 38.6, "icr": 4.2, "fixed_debt_pct": 81.0, "occupancy_pct": 92.4, "wale_yrs": 4.5},
+    {"ticker": "J69U.SI", "name": "Frasers Centrepoint Trust", "country": "SG", "exchange": "SGX", "ccy": "SGD", "sector": "Suburban Necessity Retail", "wht_pct": 0.0, "us_situs": false, "gross_yield_pct": 5.55, "ffo_growth_3y_pct": 3.6, "p_ffo": 16.5, "p_nav": 0.96, "gearing_pct": 38.2, "icr": 3.4, "fixed_debt_pct": 71.0, "occupancy_pct": 99.7, "wale_yrs": 2.1},
+
+    {"ticker": "0823.HK", "name": "Link REIT", "country": "HK", "exchange": "SEHK", "ccy": "HKD", "sector": "Necessity Retail / Logistics", "wht_pct": 0.0, "us_situs": false, "gross_yield_pct": 7.15, "ffo_growth_3y_pct": 2.4, "p_ffo": 12.6, "p_nav": 0.56, "gearing_pct": 22.8, "icr": 6.2, "fixed_debt_pct": 69.0, "occupancy_pct": 97.5, "wale_yrs": 3.1},
+    {"ticker": "0778.HK", "name": "Fortune REIT", "country": "HK", "exchange": "SEHK", "ccy": "HKD", "sector": "Suburban Necessity Retail", "wht_pct": 0.0, "us_situs": false, "gross_yield_pct": 8.40, "ffo_growth_3y_pct": 1.0, "p_ffo": 10.8, "p_nav": 0.34, "gearing_pct": 25.6, "icr": 4.1, "fixed_debt_pct": 61.0, "occupancy_pct": 94.8, "wale_yrs": 2.4},
+
+    {"ticker": "SGRO.L", "name": "Segro PLC", "country": "UK", "exchange": "LSE", "ccy": "GBP", "sector": "Industrial / Logistics", "wht_pct": 20.0, "us_situs": false, "gross_yield_pct": 3.95, "ffo_growth_3y_pct": 7.2, "p_ffo": 19.5, "p_nav": 0.81, "gearing_pct": 30.5, "icr": 5.1, "fixed_debt_pct": 92.0, "occupancy_pct": 95.0, "wale_yrs": 7.4},
+    {"ticker": "BBOX.L", "name": "Tritax Big Box REIT", "country": "UK", "exchange": "LSE", "ccy": "GBP", "sector": "Industrial / Logistics", "wht_pct": 20.0, "us_situs": false, "gross_yield_pct": 5.25, "ffo_growth_3y_pct": 5.8, "p_ffo": 15.8, "p_nav": 0.77, "gearing_pct": 30.2, "icr": 4.9, "fixed_debt_pct": 94.0, "occupancy_pct": 97.4, "wale_yrs": 11.2},
+    {"ticker": "LAND.L", "name": "Land Securities Group", "country": "UK", "exchange": "LSE", "ccy": "GBP", "sector": "Prime Retail / Office", "wht_pct": 20.0, "us_situs": false, "gross_yield_pct": 6.65, "ffo_growth_3y_pct": 2.1, "p_ffo": 11.4, "p_nav": 0.68, "gearing_pct": 35.0, "icr": 3.8, "fixed_debt_pct": 89.0, "occupancy_pct": 96.5, "wale_yrs": 6.1},
+    {"ticker": "BLND.L", "name": "British Land Co PLC", "country": "UK", "exchange": "LSE", "ccy": "GBP", "sector": "Retail Parks / Campuses", "wht_pct": 20.0, "us_situs": false, "gross_yield_pct": 6.10, "ffo_growth_3y_pct": 2.8, "p_ffo": 12.2, "p_nav": 0.66, "gearing_pct": 36.8, "icr": 3.5, "fixed_debt_pct": 91.0, "occupancy_pct": 97.2, "wale_yrs": 5.4},
+    {"ticker": "PHP.L", "name": "Primary Health Properties", "country": "UK", "exchange": "LSE", "ccy": "GBP", "sector": "Healthcare (NHS-Backed)", "wht_pct": 20.0, "us_situs": false, "gross_yield_pct": 7.35, "ffo_growth_3y_pct": 2.2, "p_ffo": 13.1, "p_nav": 0.88, "gearing_pct": 47.8, "icr": 3.1, "fixed_debt_pct": 96.0, "occupancy_pct": 99.2, "wale_yrs": 9.8},
+
+    {"ticker": "WDP.BR", "name": "Warehouses De Pauw", "country": "EU_BE", "exchange": "Euronext", "ccy": "EUR", "sector": "Industrial / Logistics", "wht_pct": 30.0, "us_situs": false, "gross_yield_pct": 5.30, "ffo_growth_3y_pct": 6.0, "p_ffo": 14.9, "p_nav": 0.98, "gearing_pct": 36.5, "icr": 5.2, "fixed_debt_pct": 90.0, "occupancy_pct": 98.1, "wale_yrs": 5.6},
+    {"ticker": "VNA.DE", "name": "Vonovia SE", "country": "EU_DE", "exchange": "XETRA", "ccy": "EUR", "sector": "Residential", "wht_pct": 26.375, "us_situs": false, "gross_yield_pct": 4.25, "ffo_growth_3y_pct": 4.0, "p_ffo": 13.8, "p_nav": 0.64, "gearing_pct": 47.2, "icr": 2.8, "fixed_debt_pct": 95.0, "occupancy_pct": 97.8, "wale_yrs": 8.0},
+    {"ticker": "URW.PA", "name": "Unibail-Rodamco-Westfield", "country": "EU_FR", "exchange": "Euronext", "ccy": "EUR", "sector": "Flagship Retail", "wht_pct": 25.0, "us_situs": false, "gross_yield_pct": 5.10, "ffo_growth_3y_pct": 3.2, "p_ffo": 8.9, "p_nav": 0.62, "gearing_pct": 44.5, "icr": 3.6, "fixed_debt_pct": 93.0, "occupancy_pct": 94.6, "wale_yrs": 4.5},
+    {"ticker": "MRL.MC", "name": "Merlin Properties SOCIMI", "country": "EU_ES", "exchange": "BME", "ccy": "EUR", "sector": "Data Centers / Logistics / Office", "wht_pct": 19.0, "us_situs": false, "gross_yield_pct": 4.45, "ffo_growth_3y_pct": 7.6, "p_ffo": 15.2, "p_nav": 0.72, "gearing_pct": 31.8, "icr": 4.8, "fixed_debt_pct": 96.0, "occupancy_pct": 95.8, "wale_yrs": 5.2},
+
+    {"ticker": "8951.T", "name": "Nippon Building Fund", "country": "JP", "exchange": "TSE", "ccy": "JPY", "sector": "Prime Office", "wht_pct": 15.315, "us_situs": false, "gross_yield_pct": 4.35, "ffo_growth_3y_pct": 2.4, "p_ffo": 20.4, "p_nav": 0.85, "gearing_pct": 43.2, "icr": 7.1, "fixed_debt_pct": 92.0, "occupancy_pct": 96.5, "wale_yrs": 4.1},
+    {"ticker": "8952.T", "name": "Japan Real Estate Investment", "country": "JP", "exchange": "TSE", "ccy": "JPY", "sector": "Prime Office", "wht_pct": 15.315, "us_situs": false, "gross_yield_pct": 4.50, "ffo_growth_3y_pct": 2.1, "p_ffo": 19.8, "p_nav": 0.84, "gearing_pct": 42.6, "icr": 6.8, "fixed_debt_pct": 90.0, "occupancy_pct": 96.8, "wale_yrs": 4.0},
+    {"ticker": "3283.T", "name": "Nippon Prologis REIT", "country": "JP", "exchange": "TSE", "ccy": "JPY", "sector": "Industrial / Logistics", "wht_pct": 15.315, "us_situs": false, "gross_yield_pct": 4.65, "ffo_growth_3y_pct": 4.2, "p_ffo": 18.6, "p_nav": 0.89, "gearing_pct": 38.5, "icr": 7.8, "fixed_debt_pct": 95.0, "occupancy_pct": 98.2, "wale_yrs": 5.1},
+    {"ticker": "3462.T", "name": "Nomura Real Estate Master Fund", "country": "JP", "exchange": "TSE", "ccy": "JPY", "sector": "Diversified", "wht_pct": 15.315, "us_situs": false, "gross_yield_pct": 5.10, "ffo_growth_3y_pct": 2.3, "p_ffo": 17.5, "p_nav": 0.82, "gearing_pct": 43.8, "icr": 6.2, "fixed_debt_pct": 91.0, "occupancy_pct": 97.6, "wale_yrs": 4.4},
+
+    {"ticker": "GMG.AX", "name": "Goodman Group", "country": "AU", "exchange": "ASX", "ccy": "AUD", "sector": "Industrial / Data Centers", "wht_pct": 15.0, "us_situs": false, "gross_yield_pct": 0.95, "ffo_growth_3y_pct": 13.5, "p_ffo": 24.8, "p_nav": 1.65, "gearing_pct": 16.5, "icr": 14.5, "fixed_debt_pct": 85.0, "occupancy_pct": 97.8, "wale_yrs": 5.1},
+    {"ticker": "SCG.AX", "name": "Scentre Group", "country": "AU", "exchange": "ASX", "ccy": "AUD", "sector": "Prime Retail", "wht_pct": 15.0, "us_situs": false, "gross_yield_pct": 5.35, "ffo_growth_3y_pct": 4.2, "p_ffo": 15.2, "p_nav": 0.96, "gearing_pct": 31.2, "icr": 3.8, "fixed_debt_pct": 88.0, "occupancy_pct": 99.3, "wale_yrs": 6.5},
+    {"ticker": "DXS.AX", "name": "Dexus", "country": "AU", "exchange": "ASX", "ccy": "AUD", "sector": "Office / Industrial", "wht_pct": 15.0, "us_situs": false, "gross_yield_pct": 6.40, "ffo_growth_3y_pct": 1.5, "p_ffo": 12.4, "p_nav": 0.74, "gearing_pct": 33.4, "icr": 3.9, "fixed_debt_pct": 86.0, "occupancy_pct": 94.5, "wale_yrs": 4.7},
+
+    {"ticker": "CAR-UN.TO", "name": "Canadian Apartment Properties REIT", "country": "CA", "exchange": "TSX", "ccy": "CAD", "sector": "Residential", "wht_pct": 25.0, "us_situs": false, "gross_yield_pct": 3.45, "ffo_growth_3y_pct": 4.8, "p_ffo": 17.8, "p_nav": 0.76, "gearing_pct": 41.0, "icr": 3.5, "fixed_debt_pct": 93.0, "occupancy_pct": 98.1, "wale_yrs": 1.0},
+    {"ticker": "GRT-UN.TO", "name": "Granite REIT", "country": "CA", "exchange": "TSX", "ccy": "CAD", "sector": "Industrial / Logistics", "wht_pct": 25.0, "us_situs": false, "gross_yield_pct": 4.85, "ffo_growth_3y_pct": 5.5, "p_ffo": 13.4, "p_nav": 0.82, "gearing_pct": 33.0, "icr": 5.3, "fixed_debt_pct": 96.0, "occupancy_pct": 95.6, "wale_yrs": 6.2},
+
+    {"ticker": "4342.SR", "name": "Jadwa REIT Saudi", "country": "SA", "exchange": "Tadawul", "ccy": "SAR", "sector": "Diversified Saudi", "wht_pct": 0.0, "us_situs": false, "gross_yield_pct": 6.90, "ffo_growth_3y_pct": 2.5, "p_ffo": 13.5, "p_nav": 0.91, "gearing_pct": 34.0, "icr": 3.6, "fixed_debt_pct": 68.0, "occupancy_pct": 96.0, "wale_yrs": 5.8},
+    {"ticker": "4330.SR", "name": "Riyad REIT", "country": "SA", "exchange": "Tadawul", "ccy": "SAR", "sector": "Diversified Saudi / Global", "wht_pct": 0.0, "us_situs": false, "gross_yield_pct": 6.40, "ffo_growth_3y_pct": 1.5, "p_ffo": 14.2, "p_nav": 0.78, "gearing_pct": 42.5, "icr": 2.7, "fixed_debt_pct": 62.0, "occupancy_pct": 92.5, "wale_yrs": 4.9}
+  ]
+}
